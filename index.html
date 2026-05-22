@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Janine Hernández Vidals — Portafolio 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Bebas+Neue&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --white:#f7f5f0;
+  --black:#0e0c09;
+  --lime:#c8f000;
+  --magenta:#ff1f6e;
+  --orange:#ff5c00;
+  --ink:#1a1612;
+  --ink2:#3a342c;
+  --ink3:#7a6e62;
+  --line:rgba(14,12,9,0.12);
+  --line-bold:rgba(14,12,9,0.25);
+}
+body{background:var(--white);color:var(--ink);font-family:'Space Grotesk',sans-serif;overflow-x:hidden}
+nav{position:sticky;top:0;z-index:100;background:var(--black);padding:0.875rem 2.5rem;display:flex;align-items:center;justify-content:space-between}
+.nav-name{font-family:'Bebas Neue',sans-serif;font-size:16px;letter-spacing:0.15em;color:var(--lime)}
+.nav-links{display:flex;gap:2rem}
+.nav-links a{font-family:'Space Grotesk',sans-serif;font-size:10px;font-weight:500;letter-spacing:0.15em;color:rgba(247,245,240,0.55);text-decoration:none;text-transform:uppercase;transition:color 0.15s}
+.nav-links a:hover{color:var(--lime)}
+header{display:grid;grid-template-columns:1fr 1fr;min-height:88vh;border-bottom:2px solid var(--black)}
+.header-left{background:var(--black);padding:4rem 2.5rem;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.header-left::before{content:'JHV';font-family:'Bebas Neue',sans-serif;font-size:22vw;color:rgba(200,240,0,0.06);position:absolute;bottom:-2rem;left:-1rem;line-height:1;pointer-events:none;white-space:nowrap}
+.eyebrow{font-family:'Space Grotesk',sans-serif;font-size:10px;font-weight:500;letter-spacing:0.2em;color:rgba(247,245,240,0.4);text-transform:uppercase;position:relative;z-index:1}
+h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(5rem,9vw,8.5rem);line-height:0.9;color:var(--white);position:relative;z-index:1;letter-spacing:0.02em}
+h1 .lime{color:var(--lime)}
+h1 .block{display:block}
+.header-left-bottom{position:relative;z-index:1}
+.role-pill{display:inline-block;background:var(--lime);color:var(--black);font-family:'Space Grotesk',sans-serif;font-size:9px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;padding:0.4rem 0.875rem;margin-bottom:1.5rem}
+.header-cta{display:flex;gap:0.75rem;flex-wrap:wrap}
+.btn{font-family:'Space Grotesk',sans-serif;font-size:9px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;padding:0.65rem 1.25rem;text-decoration:none;display:inline-block;transition:all 0.15s;border:none;cursor:pointer}
+.btn-lime{background:var(--lime);color:var(--black)}.btn-lime:hover{background:var(--white)}
+.btn-ghost{background:transparent;border:1px solid rgba(247,245,240,0.3);color:rgba(247,245,240,0.7)}.btn-ghost:hover{border-color:var(--lime);color:var(--lime)}
+.btn-black{background:var(--black);color:var(--lime)}.btn-black:hover{background:var(--white);color:var(--black)}
+.header-right{padding:4rem 2.5rem;display:flex;flex-direction:column;justify-content:center;border-left:2px solid var(--black)}
+.header-bio{font-family:'Instrument Serif',serif;font-size:1.2rem;line-height:1.8;color:var(--ink);margin-bottom:1rem}
+.header-bio-en{font-size:0.875rem;font-weight:400;line-height:1.75;color:var(--ink3);margin-bottom:2.5rem;padding-top:1rem;border-top:1px solid var(--line)}
+.stat-row{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--black);border:1px solid var(--black);margin-top:auto}
+.stat{background:var(--white);padding:1rem 1.25rem}
+.stat-num{font-family:'Bebas Neue',sans-serif;font-size:2.5rem;line-height:1;color:var(--black);letter-spacing:0.05em}
+.stat-label{font-size:9px;font-weight:500;letter-spacing:0.15em;text-transform:uppercase;color:var(--ink3);margin-top:0.2rem}
+.ticker{background:var(--lime);padding:0.55rem 0;overflow:hidden;white-space:nowrap;border-top:2px solid var(--black);border-bottom:2px solid var(--black)}
+.ticker-inner{display:inline-flex;animation:tick 20s linear infinite}
+.ticker-item{font-family:'Space Grotesk',sans-serif;font-size:9px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--black);padding:0 2rem}
+.ticker-sep{color:var(--magenta)}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+section{padding:5rem 2.5rem}
+.section-header{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:3rem;border-bottom:2px solid var(--black);padding-bottom:1rem}
+.section-label{font-family:'Bebas Neue',sans-serif;font-size:1.75rem;letter-spacing:0.05em;color:var(--black)}
+.section-count{font-family:'Space Grotesk',sans-serif;font-size:10px;font-weight:500;letter-spacing:0.15em;text-transform:uppercase;color:var(--ink3)}
+.reel-section{background:var(--black);border-bottom:2px solid var(--black)}
+.reel-section .section-label{color:var(--lime)}
+.reel-section .section-count{color:rgba(247,245,240,0.35)}
+.reel-frame{width:100%;aspect-ratio:16/9;background:#0a0a08;border:1px solid rgba(200,240,0,0.15);display:flex;align-items:center;justify-content:center;cursor:pointer;position:relative;overflow:hidden;transition:border-color 0.2s}
+.reel-frame:hover{border-color:var(--lime)}
+.scanlines{position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 3px,rgba(0,0,0,0.15) 3px,rgba(0,0,0,0.15) 4px);pointer-events:none}
+.reel-content{text-align:center;position:relative;z-index:1}
+.play-btn{width:64px;height:64px;border:2px solid var(--lime);display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;transition:all 0.2s}
+.reel-frame:hover .play-btn{background:var(--lime)}
+.play-btn svg{fill:var(--lime);width:18px;height:18px;margin-left:4px;transition:fill 0.2s}
+.reel-frame:hover .play-btn svg{fill:var(--black)}
+.reel-lbl{font-family:'Space Grotesk',sans-serif;font-size:9px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:rgba(200,240,0,0.5)}
+.projects-grid{display:grid;gap:0}
+.project{border:1px solid var(--line);border-top:none;padding:3rem;display:grid;grid-template-columns:200px 1fr;gap:3rem;align-items:start;transition:background 0.2s;position:relative}
+.project:first-child{border-top:1px solid var(--line)}
+.project:hover{background:rgba(200,240,0,0.04)}
+.project::before{content:attr(data-num);font-family:'Bebas Neue',sans-serif;font-size:5rem;color:rgba(14,12,9,0.05);position:absolute;right:2rem;top:1.5rem;line-height:1;pointer-events:none}
+.proj-num{font-family:'Space Grotesk',sans-serif;font-size:9px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--ink3);margin-bottom:1.25rem}
+.proj-title{font-family:'Bebas Neue',sans-serif;font-size:1.9rem;line-height:1;color:var(--black);margin-bottom:0.3rem;letter-spacing:0.02em}
+.proj-title-en{font-family:'Instrument Serif',serif;font-size:0.8rem;font-style:italic;color:var(--ink3);margin-bottom:1.25rem;line-height:1.4}
+.proj-role{font-family:'Space Grotesk',sans-serif;font-size:8.5px;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;padding:0.3rem 0.65rem;display:inline-block;margin-bottom:0.75rem}
+.role-creative{background:var(--lime);color:var(--black)}
+.role-pm{background:var(--black);color:var(--white)}
+.role-dir{background:var(--magenta);color:var(--white)}
+.role-research{background:var(--orange);color:var(--white)}
+.proj-years{font-family:'Space Grotesk',sans-serif;font-size:9px;font-weight:500;color:var(--ink3);letter-spacing:0.1em;margin-top:0.6rem}
+.proj-context{font-family:'Instrument Serif',serif;font-size:1.05rem;line-height:1.8;color:var(--ink);margin-bottom:0.75rem}
+.proj-context-en{font-size:0.85rem;font-weight:400;line-height:1.7;color:var(--ink3);margin-bottom:1.5rem;padding-left:0.875rem;border-left:2px solid var(--lime)}
+.proj-bullets{list-style:none;margin-bottom:1.5rem}
+.proj-bullets li{font-size:0.875rem;font-weight:400;line-height:1.75;color:var(--ink2);padding-left:1.5rem;position:relative;margin-bottom:0.3rem}
+.proj-bullets li::before{content:'→';position:absolute;left:0;color:var(--magenta);font-weight:700;font-size:0.8rem}
+.proj-tags{display:flex;gap:0.4rem;flex-wrap:wrap;margin-bottom:1.25rem}
+.proj-tag{font-family:'Space Grotesk',sans-serif;font-size:8px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink3);border:1px solid var(--line-bold);padding:0.2rem 0.55rem}
+.proj-links{display:flex;gap:0.5rem;flex-wrap:wrap;margin-top:1.25rem}
+.proj-link{font-family:'Space Grotesk',sans-serif;font-size:8.5px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--black);text-decoration:none;border:1px solid var(--black);padding:0.35rem 0.75rem;transition:all 0.15s}
+.proj-link:hover{background:var(--lime);border-color:var(--lime)}
+.proj-note{font-size:0.78rem;color:var(--ink3);line-height:1.6;margin-top:1rem;padding:0.75rem 1rem;border-left:2px solid var(--line-bold);font-style:italic}
+.contact-section{background:var(--magenta);border-top:2px solid var(--black);padding:5rem 2.5rem}
+.contact-headline{font-family:'Bebas Neue',sans-serif;font-size:clamp(3.5rem,7vw,6.5rem);line-height:0.9;color:var(--white);margin-bottom:2rem;letter-spacing:0.02em}
+.contact-headline .accent{color:var(--orange)}
+.contact-sub{font-family:'Instrument Serif',serif;font-size:1.05rem;line-height:1.8;color:rgba(255,255,255,0.85);max-width:480px;margin-bottom:0.4rem}
+.contact-sub-en{font-size:0.85rem;font-weight:400;line-height:1.7;color:rgba(255,255,255,0.5);max-width:480px;margin-bottom:3rem}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid rgba(255,255,255,0.4);margin-bottom:2.5rem}
+.contact-item{padding:1.25rem 1.5rem;border-bottom:1px solid rgba(255,255,255,0.2)}
+.contact-item:nth-child(odd){border-right:1px solid rgba(255,255,255,0.2)}
+.contact-item:nth-last-child(-n+2){border-bottom:none}
+.contact-item label{font-family:'Space Grotesk',sans-serif;font-size:8.5px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.5);display:block;margin-bottom:0.3rem}
+.contact-item a,.contact-item span{font-size:0.9rem;font-weight:500;color:var(--white);text-decoration:none;transition:color 0.15s}
+.contact-item a:hover{color:var(--orange)}
+footer{background:var(--black);padding:1.25rem 2.5rem;border-top:2px solid var(--black);display:flex;justify-content:space-between;align-items:center}
+.footer-name{font-family:'Bebas Neue',sans-serif;font-size:14px;letter-spacing:0.15em;color:var(--lime)}
+.footer-copy{font-family:'Space Grotesk',sans-serif;font-size:9px;font-weight:500;color:rgba(247,245,240,0.3);letter-spacing:0.1em}
+@media(max-width:680px){
+  header{grid-template-columns:1fr;min-height:auto}
+  .header-right{border-left:none;border-top:2px solid var(--black)}
+  nav{padding:0.875rem 1.25rem}
+  section{padding:3rem 1.25rem}
+  .contact-section{padding:3rem 1.25rem}
+  .project{grid-template-columns:1fr;gap:1.5rem;padding:2rem 1.25rem}
+  .contact-grid{grid-template-columns:1fr}
+  .contact-item:nth-child(odd){border-right:none}
+  .contact-item:nth-last-child(-n+2){border-bottom:1px solid rgba(255,255,255,0.2)}
+  .contact-item:last-child{border-bottom:none}
+  footer{flex-direction:column;gap:0.5rem;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <span class="nav-name">Janine Hernández Vidals</span>
+  <div class="nav-links">
+    <a href="#work">Work</a>
+    <a href="#reel">Reel</a>
+    <a href="#contact">Contacto</a>
+  </div>
+</nav>
+
+<header>
+  <div class="header-left">
+    <div><span class="eyebrow">Portafolio · 2026</span></div>
+    <div>
+      <h1>
+        <span class="block">Ja<span class="lime">ni</span>ne</span>
+        <span class="block">Her</span>
+        <span class="block">nández</span>
+      </h1>
+    </div>
+    <div class="header-left-bottom">
+      <div class="role-pill">Creative Producer · Director · PM</div>
+      <div class="header-cta">
+        <a class="btn btn-lime" href="https://vimeo.com/manage/videos/1165288970" target="_blank">Ver Demo Reel</a>
+        <a class="btn btn-ghost" href="mailto:janinehdzv@gmail.com">Contacto</a>
+        <a class="btn btn-ghost" href="https://www.imdb.com/es/name/nm11001104/" target="_blank">IMDb</a>
+      </div>
+    </div>
+  </div>
+  <div class="header-right">
+    <p class="header-bio">Productora creativa y directora audiovisual con experiencia en cine documental, contenido digital, comunicación institucional y promoción cinematográfica. Especializada en desarrollo de conceptos, dirección creativa de equipos y gestión de producción de principio a fin.</p>
+    <p class="header-bio-en">Creative producer and audiovisual director with experience in documentary film, digital content, institutional communications, and film promotion. Specialized in concept development, creative team direction, and end-to-end production management.</p>
+    <div class="stat-row">
+      <div class="stat"><div class="stat-num">6+</div><div class="stat-label">Años de experiencia</div></div>
+      <div class="stat"><div class="stat-num">7</div><div class="stat-label">Ediciones Doqumenta</div></div>
+      <div class="stat"><div class="stat-num">70+</div><div class="stat-label">Proyectos IMCINE FOCINE</div></div>
+      <div class="stat"><div class="stat-num">2</div><div class="stat-label">Películas en IMDb</div></div>
+    </div>
+  </div>
+</header>
+
+<div class="ticker">
+  <div class="ticker-inner">
+    <span class="ticker-item">Dirección Creativa <span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Producción Audiovisual <span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Cine Documental <span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Project Management <span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Content Strategy <span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Exhibición Cinematográfica <span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Marcas Globales <span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Dirección Creativa <span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Producción Audiovisual <span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Cine Documental <span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Project Management <span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Content Strategy <span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Exhibición Cinematográfica <span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Marcas Globales <span class="ticker-sep">✦</span></span>
+  </div>
+</div>
+
+<section id="reel" class="reel-section">
+  <div class="section-header">
+    <span class="section-label">Demo Reel</span>
+    <span class="section-count">Vimeo · 2025</span>
+  </div>
+  <div class="reel-frame" onclick="window.open('https://vimeo.com/manage/videos/1165288970','_blank')">
+    <div class="scanlines"></div>
+    <div class="reel-content">
+      <div class="play-btn">
+        <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+      </div>
+      <p class="reel-lbl">Ver en Vimeo ↗</p>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="section-header">
+    <span class="section-label">Proyectos seleccionados</span>
+    <span class="section-count">Selected Work · 06</span>
+  </div>
+  <div class="projects-grid">
+
+    <div class="project" data-num="01">
+      <div class="proj-meta">
+        <div class="proj-num">01 / 06</div>
+        <h2 class="proj-title">Telar de Paisajes</h2>
+        <p class="proj-title-en">Tapestry of Landscapes</p>
+        <span class="proj-role role-dir">Directora</span>
+        <div class="proj-years">2024</div>
+      </div>
+      <div class="proj-body">
+        <p class="proj-context">Documental parte de <em>Interfaz al futuro: Ejercicios e imaginaciones para acortar distancias</em> — proyecto artístico colectivo que explora nuestra relación con los procesos naturales urgentes del cambio climático, traduciendo su magnitud a escala humana a través del arte, la ciencia y el territorio.</p>
+        <p class="proj-context-en">Documentary film made as part of <em>Interfaz al futuro</em> — a collective art project exploring humanity's relationship with the natural phenomena of climate change, translating their scale into human experience through art, science, and territory.</p>
+        <p class="proj-note">Proyecto realizado con el apoyo del Fondo Creativo del Laboratorio de Arte, Ciencia y Tecnología del Instituto Arte A.C. y la Escuela de Arquitectura, Arte y Diseño del Tecnológico de Monterrey, con el apoyo de Fundación FEMSA. Equipo de 11 personas.</p>
+        <div class="proj-tags"><span class="proj-tag">Documental</span><span class="proj-tag">Arte colectivo</span><span class="proj-tag">Cambio climático</span><span class="proj-tag">Museo</span></div>
+        <ul class="proj-bullets">
+          <li>Dirección, guión, producción y postproducción del documental</li>
+          <li>Investigación conceptual en torno al paisaje, la memoria y el territorio</li>
+          <li>Pieza exhibida en el marco del proyecto artístico <em>Interfaz al futuro</em></li>
+        </ul>
+        <div class="proj-links">
+          <a class="proj-link" href="https://vimeo.com/manage/videos/1052659150" target="_blank">Ver en Vimeo ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project" data-num="02">
+      <div class="proj-meta">
+        <div class="proj-num">02 / 06</div>
+        <h2 class="proj-title">Compañía Staff Audiovisual — Tec de Monterrey</h2>
+        <p class="proj-title-en">Audiovisual Company · Campus Querétaro</p>
+        <span class="proj-role role-creative">Co-coordinadora Creativa · Docente</span>
+        <div class="proj-years">2022 — Actual</div>
+      </div>
+      <div class="proj-body">
+        <p class="proj-context">Co-coordinación y dirección creativa de la Compañía Staff Audiovisual del Tecnológico de Monterrey Campus Querétaro. Formación de 30+ estudiantes en producción en vivo, producciones audiovisuales por compañía artística representativa y campañas institucionales.</p>
+        <p class="proj-context-en">Co-coordination and creative direction of the Staff Audiovisual Company at Tec de Monterrey Campus Querétaro — training 30+ students in live production, per-company audiovisual projects, and institutional campaigns across 7 representative artistic companies each semester.</p>
+        <div class="proj-tags"><span class="proj-tag">Dirección Creativa</span><span class="proj-tag">Producción en vivo</span><span class="proj-tag">Docencia</span><span class="proj-tag">Campaña</span></div>
+        <ul class="proj-bullets">
+          <li>Dirección creativa de concepto, guión y tratamiento audiovisual — 7 compañías artísticas por semestre</li>
+          <li>Circuitos cerrados en vivo: 3 cámaras, switcher, foto fija, 30+ estudiantes por evento</li>
+          <li>Producciones por compañía: videoclips, cortometrajes y campañas audiovisuales artísticas</li>
+          <li>Campaña nacional VIBRART 2025 — fotografía institucional de categorías</li>
+          <li>Videoclip "Éxodo" (Danza) · "Manifiesto" mixmedia (Coro y Orquesta)</li>
+        </ul>
+        <div class="proj-links">
+          <a class="proj-link" href="https://www.instagram.com/staffav_qro/" target="_blank">Instagram ↗</a>
+          <a class="proj-link" href="https://www.youtube.com/watch?v=fZCdHlCICwU" target="_blank">Éxodo ↗</a>
+          <a class="proj-link" href="https://www.youtube.com/watch?v=FmHAr0v3zAA" target="_blank">VIBRART Recap ↗</a>
+          <a class="proj-link" href="https://www.youtube.com/@SoyCooltural/videos" target="_blank">Canal YouTube ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project" data-num="03">
+      <div class="proj-meta">
+        <div class="proj-num">03 / 06</div>
+        <h2 class="proj-title">Festival Doqumenta</h2>
+        <p class="proj-title-en">International Documentary Film & Non-Fiction Festival</p>
+        <span class="proj-role role-creative">Coordinadora Creativa Audiovisual</span>
+        <div class="proj-years">2018 — 2025</div>
+      </div>
+      <div class="proj-body">
+        <p class="proj-context">Seis ediciones como coordinadora audiovisual del Festival Internacional de Cine y Narrativas de No ficción Doqumenta, y una edición como co-coordinadora del área de Comunicación con dirección creativa. Responsable de cineminutos, videos de resultados y gestión del equipo audiovisual.</p>
+        <p class="proj-context-en">Six editions as audiovisual coordinator of Festival Doqumenta — Mexico's International Documentary Film & Non-Fiction Festival — plus one edition as co-coordinator of Communications with creative direction. Responsible for festival trailers, recap videos, and team management.</p>
+        <div class="proj-tags"><span class="proj-tag">Cine Documental</span><span class="proj-tag">Concepto Creativo</span><span class="proj-tag">Festival</span><span class="proj-tag">No ficción</span></div>
+        <ul class="proj-bullets">
+          <li>Parte del equipo de la línea creativa anual junto al equipo curatorial</li>
+          <li>Dirección creativa de cineminutos: briefing y línea narrativa a productoras externas</li>
+          <li>Coordinación de videos de resultados en tiempo real durante el festival</li>
+          <li>Gestión del equipo audiovisual y enlace con productoras externas</li>
+          <li>Co-coordinación de Comunicación 2024–2025: redes y contenido audiovisual</li>
+        </ul>
+        <div class="proj-links">
+          <a class="proj-link" href="https://doqumenta.org/" target="_blank">Web ↗</a>
+          <a class="proj-link" href="https://www.youtube.com/watch?v=gKB2SFiKnUA&list=PLHII1uXU8i4_m1Kap4w2des9BzxSteo1t" target="_blank">Cineminutos ↗</a>
+          <a class="proj-link" href="https://www.instagram.com/doqumentamx/" target="_blank">Instagram ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project" data-num="04">
+      <div class="proj-meta">
+        <div class="proj-num">04 / 06</div>
+        <h2 class="proj-title">The Lift</h2>
+        <p class="proj-title-en">Commercial & Music Video Production</p>
+        <span class="proj-role role-research">Production Research</span>
+        <div class="proj-years">2021 — 2023</div>
+      </div>
+      <div class="proj-body">
+        <p class="proj-context">Desarrollo de breakdowns de preproducción para pitches con marcas globales y productoras internacionales de alto perfil.</p>
+        <p class="proj-context-en">Pre-production research and breakdown development for pitches with global brands and high-profile international production companies.</p>
+        <div class="proj-tags"><span class="proj-tag">Publicidad</span><span class="proj-tag">Preproducción</span><span class="proj-tag">Marcas globales</span></div>
+        <ul class="proj-bullets">
+          <li>Breakdowns para Nike, Lululemon, Don Julio, Samsung, Expedia, Neutrogena y más</li>
+          <li>Colaboración con Somesuch, Radical Media, Prettybird, Smuggler</li>
+          <li>Gestión simultánea de 5+ proyectos en distintas etapas de pitch / venta</li>
+        </ul>
+        <div class="proj-links">
+          <a class="proj-link" href="https://thelift.mx/" target="_blank">The Lift ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project" data-num="05">
+      <div class="proj-meta">
+        <div class="proj-num">05 / 06</div>
+        <h2 class="proj-title">IMCINE — FOCINE Exhibición</h2>
+        <p class="proj-title-en">Instituto Mexicano de Cinematografía</p>
+        <span class="proj-role role-pm">Gestión y Promoción Nacional</span>
+        <div class="proj-years">2022 — Actual</div>
+      </div>
+      <div class="proj-body">
+        <p class="proj-context">Gestión colaborativa de los programas de exhibición de cine mexicano a nivel nacional y de espacios de cine en formación — 50 a 70 proyectos anuales entre ambas convocatorias de equipamiento y programas de exhibición.</p>
+        <p class="proj-context-en">Collaborative management of national Mexican cinema exhibition programs and emerging cinema spaces — 50 to 70 projects annually across equipment and programming grants, with direct communication with spaces across Mexico.</p>
+        <div class="proj-tags"><span class="proj-tag">Exhibición</span><span class="proj-tag">Promoción nacional</span><span class="proj-tag">Política cultural</span></div>
+        <ul class="proj-bullets">
+          <li>Apoyo en convocatorias FOCINE Exhibición: equipamiento y programas de exhibición</li>
+          <li>Comunicación directa con espacios cinematográficos a escala nacional</li>
+          <li>Planeación, documentación y apoyo en líneas curatoriales de exhibición</li>
+          <li>Optimización de procesos internos de seguimiento y reporte</li>
+        </ul>
+        <div class="proj-links">
+          <a class="proj-link" href="https://www.imcine.gob.mx/focine#sec-exhibicion" target="_blank">Resultados históricos ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project" data-num="06">
+      <div class="proj-meta">
+        <div class="proj-num">06 / 06</div>
+        <h2 class="proj-title">Huevocartoon</h2>
+        <p class="proj-title-en">Animation Feature Films</p>
+        <span class="proj-role role-pm">Asistente de Producción</span>
+        <div class="proj-years">2019 — 2020</div>
+      </div>
+      <div class="proj-body">
+        <p class="proj-context">Asistencia de producción en dos largometrajes de animación de la franquicia mexicana de cine familiar.</p>
+        <p class="proj-context-en">Production assistant on two animated feature films from one of Mexico's most recognized family animation franchises.</p>
+        <div class="proj-tags"><span class="proj-tag">Animación</span><span class="proj-tag">Largometraje</span><span class="proj-tag">Cine</span></div>
+        <ul class="proj-bullets">
+          <li><em>Un Rescate de Huevitos</em> (2021) — seguimiento de pipeline y shots de animación</li>
+          <li><em>Huevitos Congelados</em> (2022) — coordinación con artistas y resolución de bloqueos de producción</li>
+        </ul>
+        <div class="proj-links">
+          <a class="proj-link" href="https://www.imdb.com/es/name/nm11001104/" target="_blank">IMDb ↗</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" class="contact-section">
+  <h2 class="contact-headline">Hablemos<br>de tu próximo<br><span class="accent">proyecto</span></h2>
+  <p class="contact-sub">Disponible para roles remotos e híbridos en dirección creativa, producción y gestión de proyectos en medios, cultura y entretenimiento.</p>
+  <p class="contact-sub-en">Available for remote and hybrid roles in creative direction, production, and project management across media, culture, and entertainment.</p>
+  <div class="contact-grid">
+    <div class="contact-item">
+      <label>Email</label>
+      <a href="mailto:janinehdzv@gmail.com">janinehdzv@gmail.com</a>
+    </div>
+    <div class="contact-item">
+      <label>Ubicación</label>
+      <span>Querétaro, México</span>
+    </div>
+    <div class="contact-item">
+      <label>LinkedIn</label>
+      <a href="https://www.linkedin.com/in/janine-hernández-vidals-9a6730108" target="_blank">janine-hernández-vidals</a>
+    </div>
+    <div class="contact-item">
+      <label>IMDb</label>
+      <a href="https://www.imdb.com/es/name/nm11001104/" target="_blank">nm11001104</a>
+    </div>
+  </div>
+  <a class="btn btn-black" href="mailto:janinehdzv@gmail.com">Escribir un mensaje</a>
+</section>
+
+<footer>
+  <span class="footer-name">Janine Hernández Vidals</span>
+  <span class="footer-copy">Portafolio 2026 · Querétaro, México</span>
+</footer>
+
+</body>
+</html>
